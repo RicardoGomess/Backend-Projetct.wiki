@@ -3,9 +3,15 @@ Neste projeto pretendo realizar uma API para dar suporte a um "Food Tracker", um
 Objectivos:
 - Criação de uma base de dados com alimentos;
 - Sistema de Login do Usuário;
-- Possibilidade de editar o "Peso Corporal" do usuário previamente estabelecido.  
-- Secção de adicionar um novo alimento com determinadas características, ou eliminar algum já existente.
-- Diário alimentar onde se adicionam os alimentos do dia, fazendo a soma das calorias totais.
-- Possibilidade de ver o aporte calórico, em cada um dos últimos 7 dias.
-- Upload de foto, como possivel métrica para verificar o progresso (engordar ou emagrecer).
+- Possibilidade de requerer todos os usuário na base de dados, ou mesmo especificamente por um ID.
+- Adicionar, eliminar e alterar usuários.
+- Secção de adicionar um novo alimento com determinadas características, ou eliminar e alterar algum já existente.
+- Registar um novo usuário
+- Ao registar um novo usuário, um token é imitido juntamente com um cookie.
+- As passwords estão todas encriptadas por questões de segurança.
+- Login é feito através de email e password.
+- Apos o login será emitido um token juntamente com um cookie.
+- Quando são inseridos os dados do login (email e password) é feita a comparação com os dados do registo que estão guardados na base de dados, para ver se correspondem. 
+- Se algum dos campos (email ou password) estiverem incorretos, será emitido um aviso de erro.
+- Ao ser feito o logout será emitido um token = none.
 
